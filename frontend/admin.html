@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Store admin | Winchester Graphics</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="stylesheet" href="styles.css?v=20261205-showcase-size" />
+<script src="admin.js?v=20261205" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner admin-header">
+    <a class="brand" href="index.html"><strong>Winchester Graphics</strong></a>
+    <a href="index.html">View storefront</a>
+  </div>
+</header>
+<main class="wrap admin-main">
+  <h1>Store administration</h1>
+  <p class="admin-note">Sign in with an administrator account to manage products and orders.</p>
+  <form id="adminLogin" class="admin-login">
+    <label>Email <input name="email" type="email" autocomplete="username" required /></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required /></label>
+    <button class="btn btn-primary" type="submit">Sign in</button>
+  </form>
+  <p id="adminMessage" class="admin-message" role="status" aria-live="polite"></p>
+
+  <section id="adminDashboard" hidden>
+    <section class="admin-panel">
+      <h2>One-time administrator setup</h2>
+      <p>Use this only after creating an account whose email matches the configured administrator email.</p>
+      <form id="bootstrapAdmin" class="admin-login">
+        <label>Administrator email <input name="email" type="email" required /></label>
+        <label>Bootstrap token <input name="bootstrapToken" type="password" required /></label>
+        <button class="btn btn-outline" type="submit">Enable administrator access</button>
+      </form>
+    </section>
+
+    <section class="admin-panel">
+      <h2>Products</h2>
+      <p>Paste a product as JSON to add or update it. Image paths are relative to <code>assets/img/products/</code>.</p>
+      <form id="productForm">
+        <label for="productJson">Product JSON</label>
+        <textarea id="productJson" rows="12" spellcheck="false" required></textarea>
+        <button class="btn btn-primary" type="submit">Save product</button>
+      </form>
+      <div id="adminProducts" class="admin-list"></div>
+    </section>
+
+    <section class="admin-panel">
+      <h2>Orders</h2>
+      <div id="adminOrders" class="admin-list"></div>
+    </section>
+  </section>
+</main>
+</body>
+</html>

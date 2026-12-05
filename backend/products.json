@@ -1,0 +1,449 @@
+[
+  {
+    "id": "ssd-fiba-home-wc",
+    "name": "South Sudan FIBA World Cup Home Kit",
+    "category": "basketball",
+    "price": 1200,
+    "image": "basketball-white.jpg",
+    "badge": "",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "added": "2026-09-10",
+    "featured": true,
+    "desc": "The Bright Stars home jersey in white, with SOUTH SUDAN chest print and the national flag badge. Premium breathable mesh, cut for movement — our most requested basketball piece."
+  },
+  {
+    "id": "ssd-fiba-away-wc",
+    "name": "South Sudan FIBA Away Kit",
+    "category": "basketball",
+    "price": 1200,
+    "image": "basketball-black.jpg",
+    "badge": "",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "added": "2026-08-20",
+    "featured": false,
+    "desc": "Away colourway in deep navy with white lettering. Same breathable mesh and relaxed basketball cut as the home jersey."
+  },
+  {
+    "id": "ssd-home-kit",
+    "name": "South Sudan Home Kit",
+    "category": "football",
+    "price": 1200,
+    "image": "basketball-white.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "added": "2026-08-02",
+    "featured": true,
+    "desc": "White home football shirt with the national crest. Light match fabric, ready for your name and number at no extra hassle."
+  },
+  {
+    "id": "ssd-away-kit",
+    "name": "South Sudan Away Kit",
+    "category": "football",
+    "price": 1200,
+    "image": "basketball-black.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "added": "2026-08-02",
+    "featured": true,
+    "desc": "Away football shirt in national green. Printed crest, breathable body, and space on the back for player names and numbers."
+  },
+  {
+    "id": "winchester-graphics-tee",
+    "name": "Winchester Graphics Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "winchester graphics-tee.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the Winchester Graphics logo printed at the front in white. An everyday way of supporting Winchester Graphics."
+  },
+  {
+    "id": "winchester-graphics-tee-2",
+    "name": "Winchester Graphics Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "winchester graphics-tee2.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the Winchester Graphics logo printed at the front in white. An everyday way of supporting Winchester Graphics."
+  },
+  {
+    "id": "ssd-independence-tee",
+    "name": "SSD Independence Day Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "ssd-independence.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the South Sudan print on the chest. An everyday way to be proud of the country."
+  },
+  {
+    "id": "ssd-independence-tee2",
+    "name": "SSD Independence Day Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "ssd-independence2.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the South Sudan print on the chest. An everyday way to be proud of the country."
+  },
+  {
+    "id": "ssd-independence-tee3",
+    "name": "SSD Independence Day Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "ssd-independence3.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the South Sudan print on the chest. An everyday way to be proud of the country."
+  },
+  {
+    "id": "ssd-independence-tee4",
+    "name": "SSD Independence Day Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "ssd-independence4.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with the South Sudan print on the chest. An everyday way to be proud of the country."
+  },
+  {
+    "id": "suppernile-tee",
+    "name": "UpperNile Studio Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "uppernile-tee.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with UpperNile Studios logo printed at the front. An everyday way of supporting UpperNile Studio."
+  },
+  {
+    "id": "sicony-tee",
+    "name": "Sicony Creative Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "sicony-tee.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Brown"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "Soft cotton tee with Sicony Creative printed at the front and back filled with history."
+  },
+  {
+    "id": "ssd-bball-tee-black",
+    "name": "SSD Basketball Tee — Black",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "basketball-black.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "added": "2026-07-15",
+    "featured": false,
+    "desc": "The same basketball print on a black cotton body, finished with a durable DTF transfer."
+  },
+  {
+    "id": "ssd-bball-tank-black",
+    "name": "SSD Basketball Tank — Black",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "basketball-black.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "added": "2026-07-20",
+    "featured": false,
+    "desc": "Sleeveless training tank in black. Light, quick drying and good for warm-ups or the gym."
+  },
+  {
+    "id": "ssd-bball-tank-white",
+    "name": "SSD Basketball Tank — White",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "basketball-white.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "added": "2026-07-20",
+    "featured": false,
+    "desc": "White training tank with the team print. Pairs with the basketball shorts for a full practice set."
+  },
+  {
+    "id": "twic-east-tee",
+    "name": "Twic East Girls Association Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "winchester graphics-tee.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "added": "2026-09-05",
+    "featured": false,
+    "desc": "Association tee printed for community events and fundraisers. We can swap in your own association artwork."
+  },
+  {
+    "id": "get-the-bag-tee",
+    "name": "Get The Bag Tee",
+    "category": "tshirts",
+    "price": 1200,
+    "image": "winchester graphics-tee2.jpg",
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "added": "2026-06-28",
+    "featured": false,
+    "desc": "Statement slogan tee on a white cotton body. A simple print that reads clearly from across the room."
+  },
+  {
+    "id": "laawah-palm",
+    "name": "Laawah Butterfly Design",
+    "category": "laawah",
+    "price": 2500,
+    "image": "laawah-butterfly.jpg",
+    "badge": "",
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "One color"
+    ],
+    "added": "2026-08-12",
+    "featured": true,
+    "desc": "Full-length laawah in flowing fabric with a palm and river print. One size, styled the traditional way."
+  },
+  {
+    "id": "laawah-coat-of-arms",
+    "name": "Laawah Coat of Arms Design",
+    "category": "laawah",
+    "price": 2500,
+    "image": "laawah-coat of arms.jpg",
+    "badge": "",
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "One Color"
+    ],
+    "added": "2026-09-08",
+    "featured": true,
+    "desc": "Made for weddings and dowry ceremonies. Choose your colours and we print names, dates or family patterns."
+  },
+  {
+    "id": "laawah-garang",
+    "name": "Laawah Dr. John Garang Design",
+    "category": "laawah",
+    "price": 2500,
+    "image": "laawah-garang.jpg",
+    "badge": "",
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "One Color"
+    ],
+    "added": "2026-09-08",
+    "featured": true,
+    "desc": "Made for weddings and dowry ceremonies. Choose your colours and we print names, dates or family patterns."
+  },
+  {
+    "id": "laawah-ssd-heart",
+    "name": "Laawah SSD Heart Design",
+    "category": "laawah",
+    "price": 2500,
+    "image": "laawah-ssd heart.jpg",
+    "badge": "",
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "One Color"
+    ],
+    "added": "2026-09-08",
+    "featured": true,
+    "desc": "Made for weddings and dowry ceremonies. Choose your colours and we print names, dates or family patterns."
+  }
+]
